@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[edge_functions]]
+  function = "chat"
+  path = "/api/chat"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
